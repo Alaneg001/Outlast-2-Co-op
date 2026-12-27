@@ -1,0 +1,27 @@
+601 RCDATA "../../assets/head/BlakeCleanV6.bin"
+602 RCDATA "../../assets/head/BlakeV6Skin.png"
+603 RCDATA "../../assets/head/BlakeV6Normal.png"
+
+#include <winver.h>
+#include "Version.hpp"
+1 VERSIONINFO
+FILEVERSION O2COOP_VERSION_RC
+PRODUCTVERSION O2COOP_VERSION_RC
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_DLL
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Outlast 2 Co-op Mod (unofficial)"
+            VALUE "FileVersion", O2COOP_VERSION
+            VALUE "ProductName", "Outlast 2 Co-op Mod"
+            VALUE "ProductVersion", O2COOP_VERSION
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

@@ -1,0 +1,54 @@
+OUTLAST 2 CO-OP (2 graczy)
+
+Fabula Outlast 2 we dwoje. Mod nieoficjalny, niezwiazany z Red Barrels.
+
+WYMAGANIA
+- Windows 10 lub 11 (64-bit), Outlast 2 w wersji Steam
+- Kazdy gracz ma wlasna kopie gry i te sama wersje moda
+
+INSTALACJA
+1. Rozpakuj cala paczke do dowolnego folderu.
+2. Zamknij Outlast 2, uruchom InstallMod.bat i wybierz 1.
+3. Znajomy robi to samo.
+Odinstalowanie: InstallMod.bat i opcja 2.
+
+Recznie: skopiuj dinput8.dll i Outlast2Coop.ini do Outlast 2\Binaries\Win64,
+obok Outlast2.exe. Zeby odinstalowac, usun oba pliki.
+
+GRA PRZEZ STEAM
+1. Uruchomcie gre przez Steam.
+2. Host: F1, "Hostuj gre", Polaczenie: Steam, Start.
+3. Host: zapros znajomego w menu Co-op ("Zapros znajomego Steam").
+
+GRA PRZEZ LAN LUB VPN (Radmin VPN, ZeroTier, Tailscale; port UDP 27788)
+1. Host: F1, "Hostuj gre", Polaczenie: LAN lub VPN, Start.
+2. Znajomy: F1, "Gry w sieci", wybiera gre i klika "Polacz".
+   Gdy lista jest pusta: "Dolacz po adresie" (w Tailscale zawsze).
+   Host widzi swoj adres w menu Co-op.
+
+ZAPISY
+Gdy jedno z Was wczyta zapis, drugie po chwili wczyta ten sam etap. Nie trzeba nic klikac.
+Gra zaklada wtedy nowy zapis z ekwipunkiem startowym. Stare zapisy zostaja bez zmian.
+Gdy wczytacie zapis naraz, liczy sie zapis Hosta.
+
+KLAWISZE
+F1 menu    T czat    V mikrofon    G pokaz miejsce    B / N daj baterie / bandaz
+F6 idz do partnera    F7 wyrownaj etap    F8 przywolaj partnera
+G, B i N zmienisz w pliku Outlast2Coop.ini w folderze gry.
+
+JEZYK
+Na polskim Windowsie mod jest po polsku, na kazdym innym po angielsku.
+Zmienisz to w menu Co-op: Ustawienia, Jezyk.
+
+OGRANICZENIA
+- Dokladnie 2 graczy.
+- Menu Co-op dziala na myszke i klawiature, bez pada.
+- Klucze fabularne nie trafiaja do ekwipunku partnera.
+- Gdy wczytacie gre w roznym czasie, czesc wrogow moze zyc tylko u jednego gracza.
+
+PROBLEMY
+Niektore antywirusy nie lubia niepodpisanych plikow dinput8.dll.
+Do zgloszenia bledu dolacz pliki Outlast2Coop.log i Outlast2Coop_crash.log (jesli jest)
+z folderu Outlast 2\Binaries\Win64, od obu graczy. Skopiuj je przed ponownym
+uruchomieniem gry, bo pierwszy z nich jest wtedy czyszczony. Log moze zawierac nicki
+i adresy IP, wiec nie wrzucaj go publicznie.
